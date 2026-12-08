@@ -1,5 +1,5 @@
 # game
-for animation _ mixamo
+for animation _ mixamo\n
 for code _ claude
 for 3d models _ sketchfab
 for musics _ 
