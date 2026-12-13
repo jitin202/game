@@ -1,5 +1,5 @@
 # game
-for animation _ mixamo
+for animation _ mixamo / meshy ai
 
 for code _ claude
 
